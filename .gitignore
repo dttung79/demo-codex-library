@@ -1,0 +1,59 @@
+# Logs
+logs
+*.log
+npm-debug.log*
+yarn-debug.log*
+pnpm-debug.log*
+
+# Runtime data
+pids
+*.pid
+*.seed
+*.pid.lock
+
+# Dependency directories
+node_modules/
+.pnp/
+.pnp.js
+
+# Build output
+.next/
+out/
+.turbo/
+dist/
+build/
+
+db/**/*.sqlite
+
+# Testing
+coverage/
+.jest-cache/
+.jest/
+playwright-report/
+playwright/.cache/
+
+# TypeScript
+*.tsbuildinfo
+
+# Environment files
+.env
+.env.*
+!.env.example
+supabase/.env*
+
+# Tooling
+.idea/
+.vscode/
+*.swp
+*~
+.DS_Store
+
+# Package managers
+.npm/
+.pnpm-store/
+
+# Miscellaneous
+.tmp/
+tmp/
+
+sb.txt

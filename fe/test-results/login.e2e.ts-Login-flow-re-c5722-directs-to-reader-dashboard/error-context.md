@@ -1,0 +1,55 @@
+# Page snapshot
+
+```yaml
+- generic [ref=e3]:
+  - banner [ref=e4]:
+    - generic [ref=e5]: Leitor
+    - heading "Bem-vindo de volta à sua biblioteca digital" [level=1] [ref=e6]
+    - paragraph [ref=e7]: Continue de onde parou, acompanhe reservas e descubra novas histórias recomendadas pela equipe.
+    - generic [ref=e8]:
+      - link "Explorar catálogo" [ref=e9] [cursor=pointer]:
+        - /url: "#explore"
+      - link "Ver itens agendados" [ref=e10] [cursor=pointer]:
+        - /url: "#agendados"
+  - generic [ref=e11]:
+    - generic [ref=e12]:
+      - heading "Seu desempenho" [level=2] [ref=e13]
+      - generic [ref=e14]: Atualizado há 2 horas
+    - generic [ref=e15]:
+      - article [ref=e16]:
+        - generic [ref=e17]: Livros emprestados
+        - generic [ref=e18]: "12"
+        - paragraph [ref=e19]: 3 devoluções previstas para esta semana
+      - article [ref=e20]:
+        - generic [ref=e21]: Reservas ativas
+        - generic [ref=e22]: "5"
+        - paragraph [ref=e23]: Você será notificado assim que cada item estiver disponível
+      - article [ref=e24]:
+        - generic [ref=e25]: Tempo médio de leitura
+        - generic [ref=e26]: 6h 40m
+        - paragraph [ref=e27]: Com base nas últimas 4 leituras concluídas
+  - generic [ref=e28]:
+    - generic [ref=e29]:
+      - heading "Pronto para ler" [level=2] [ref=e30]
+      - link "Ver lista completa" [ref=e31] [cursor=pointer]:
+        - /url: "#"
+    - list [ref=e32]:
+      - listitem [ref=e33]:
+        - heading "A Biblioteca da Meia-Noite" [level=3] [ref=e34]
+        - generic [ref=e35]:
+          - generic [ref=e36]: Romance
+          - generic [ref=e37]: Disponível agora
+        - paragraph [ref=e38]: Explore realidades alternativas em uma narrativa sobre escolhas e segundas chances.
+      - listitem [ref=e39]:
+        - heading "Fundamentos de Catalogação" [level=3] [ref=e40]
+        - generic [ref=e41]:
+          - generic [ref=e42]: Guia
+          - generic [ref=e43]: PDF
+        - paragraph [ref=e44]: Aprimore sua organização pessoal com orientações de especialistas em biblioteconomia.
+      - listitem [ref=e45]:
+        - 'heading "Documentário: Arquivos Vivos" [level=3] [ref=e46]'
+        - generic [ref=e47]:
+          - generic [ref=e48]: Vídeo
+          - generic [ref=e49]: 60 minutos
+        - paragraph [ref=e50]: Conheça bibliotecas inovadoras que utilizam tecnologia para preservar memórias locais.
+```
